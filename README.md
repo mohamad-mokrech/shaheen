@@ -14,7 +14,7 @@ Created by [**Mohamad Mokrech**](https://github.com/mohamad-mokrech)
 
 ## What it does
 
-- **Acts on your screen.** "Open Calculator then click 7", "search YouTube for lofi beats", "rename this file to Report". You see its own pointer move, and every step as it happens.
+- **Acts on your screen.** "Open Calculator then click 7", "search for the weather in Beirut", "rename this file to Report". You see its own pointer move, and every step as it happens.
 - **Shows you how.** Ask where something is, and it draws numbered notes on the real buttons.
 - **Understands Levantine Arabic** and English, spoken or typed.
 - **Direct commands need no account.** They are understood on your PC, and so is your voice.

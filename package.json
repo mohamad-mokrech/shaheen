@@ -1,7 +1,7 @@
 {
   "name": "shaheen",
   "productName": "Shaheen",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Talk to your Windows PC, or type, and it does it. In Arabic and English.",
   "private": true,
   "license": "MIT",
