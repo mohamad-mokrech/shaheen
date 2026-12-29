@@ -1,0 +1,10 @@
+name: Something went wrong / في شي ما زبط
+description: Arabic or English. Please remove private details first.
+body:
+  - type: textarea
+    attributes: { label: "What did you say or type, and what happened? / شو قلت أو كتبت، وشو صار؟" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: "Which app were you in? / بأي برنامج كنت؟" }
+  - type: input
+    attributes: { label: "Shaheen version, Windows version, connected model / إصدار شاهين وويندوز والموديل" }

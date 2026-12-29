@@ -1,0 +1,20 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>Shaheen</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; connect-src 'self' blob: https://huggingface.co https://*.huggingface.co https://*.hf.co">
+<link rel="stylesheet" href="bar.css">
+<main id="root"><div id="card">
+  <div id="hood">
+    <button id="eye" type="button"><svg viewBox="0 0 64 64" aria-hidden="true">
+      <defs><radialGradient id="iris"><stop offset=".45" stop-color="#3a1e0d"/><stop offset=".8" stop-color="#8a5226"/><stop offset="1" stop-color="#4b2a13"/></radialGradient><clipPath id="ball"><circle cx="32" cy="32" r="22.5"/></clipPath></defs>
+      <circle cx="32" cy="32" r="22.5" fill="#0c1118"/><g clip-path="url(#ball)"><g id="gaze"><circle cx="32" cy="32" r="16" fill="url(#iris)"/><circle id="pupil" cx="32" cy="32" r="9" fill="#050404"/><circle cx="37.5" cy="26.5" r="3.4" fill="#fff"/><circle cx="27" cy="38" r="1.5" fill="#fff" opacity=".45"/></g><path id="lid" d="M4 0H60V23Q32 9 4 27Z"/></g>
+      <circle id="rest" cx="32" cy="32" r="27"/><circle id="orbit" cx="32" cy="32" r="27"/></svg></button>
+    <form id="form"><input id="text" dir="auto" autocomplete="off" spellcheck="false" maxlength="4000"></form>
+    <span id="mark" hidden></span>
+    <button id="stop" type="button" hidden></button>
+    <button id="send" class="icon" type="submit" form="form" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5"/></svg></button>
+    <button id="reply" class="icon" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 5.5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-3.5 3v-3a2 2 0 0 1-2-2z"/></svg></button>
+    <button id="lang" class="icon" type="button"></button>
+    <button id="gear" class="icon" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h7M14 6h3M3 14h3M10 14h7"/><circle cx="12" cy="6" r="2"/><circle cx="8" cy="14" r="2"/></svg></button>
+    <button id="fold" class="icon" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10"/></svg></button>
+  </div>
+  <section id="breast" hidden aria-live="polite"></section>
+</div></main><script type="module" src="bar.js"></script></html>

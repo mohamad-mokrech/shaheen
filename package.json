@@ -1,0 +1,31 @@
+{
+  "name": "shaheen",
+  "productName": "Shaheen",
+  "version": "1.0.0",
+  "description": "Talk to your Windows PC, or type, and it does it. In Arabic and English.",
+  "private": true,
+  "license": "MIT",
+  "author": "Mohamad Mokrech (https://github.com/mohamad-mokrech)",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "os": [
+    "win32"
+  ],
+  "main": "src/main.js",
+  "scripts": {
+    "setup": "node vendor.js && node native/build.js",
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "package": "npm run setup && node package.js",
+    "release": "npm run package && node release.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/readex-pro": "^6.0.1",
+    "@huggingface/transformers": "^4.4.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2"
+  }
+}

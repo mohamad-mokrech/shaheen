@@ -1,0 +1,5 @@
+// A harmless window for the end-to-end test. It writes what happened to a file.
+const { app, BrowserWindow } = require('electron'), fs = require('fs'); app.setPath('userData', process.argv[3]);
+app.whenReady().then(() => { fs.writeFileSync(process.argv[2], '{}'); const w = new BrowserWindow({ width: 900, height: 620, webPreferences: { backgroundThrottling: false } });
+  w.loadURL('data:text/html;charset=utf-8,' + encodeURIComponent(`<title>Shaheen test page</title><body style="font:20px Segoe UI;padding:120px 60px;display:grid;gap:16px;width:400px"><input id=subject aria-label="Subject"><input id=password type=password aria-label="Password"><button id=note>Note</button><button id=send>Send</button><script>S={};note.onclick=()=>S.note=(S.note||0)+1;send.onclick=()=>S.sent=(S.sent||0)+1;get=()=>({...S,subject:subject.value,password:password.value,focus:document.activeElement.id})</script>`));
+  setInterval(() => w.webContents.executeJavaScript('get()').then((s) => fs.writeFileSync(process.argv[2], JSON.stringify(s))).catch(() => {}), 60); });
